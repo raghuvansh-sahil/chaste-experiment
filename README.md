@@ -37,5 +37,5 @@ These results align closely with ChaSTE’s published in-situ values of **0.0115
     ```
 3. **Run the Jupyter Notebook**
     ```bash
-    jupyter notebook calibrated_notebook.ipynb
+    jupyter notebook chaste_experiment.ipynb
     ```
