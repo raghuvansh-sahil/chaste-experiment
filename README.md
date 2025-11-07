@@ -18,7 +18,7 @@ It reproduces the **in-situ thermal conductivity measurements** reported in
 
 ## 📈 Key Results
 
-| Heating Cycle | Estimated Thermal Conductivity (k) |
+| Heating Cycle | Estimated Thermal Conductivity (k)  |
 |---------------|-------------------------------------|
 | First Peak    | 0.01270 W/m·K                       |
 | Second Peak   | 0.01191 W/m·K                       |
@@ -28,7 +28,7 @@ These results align closely with ChaSTE’s published in-situ values of **0.0115
 ## 🚀 Steps to Run
 1. **Clone the repository**
     ```bash
-    git clone <url>
+    git clone https://github.com/raghuvansh-sahil/chaste-experiment
     cd chaste-experiment
     ```
 2. **Install dependencies**
